@@ -12,7 +12,7 @@ export function useSections() {
         if (!response.ok) throw new Error('Sections unavailable');
         const data = await response.json();
         if (!Array.isArray(data.specialistAreas)) throw new Error('Invalid sections response');
-        setSections({ about: data.about || initialAbout, specialistAreas: data.specialistAreas });
+        setSections({ about: { ...initialAbout, ...data.about }, specialistAreas: data.specialistAreas });
       } catch (error) {
         if (error.name !== 'AbortError') console.error('Unable to refresh website sections; showing the last available content.');
       }

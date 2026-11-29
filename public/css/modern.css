@@ -207,9 +207,14 @@ header .btn-primary { margin: 14px 0 0; }
 #about .about-copy hr { margin: 20px 0 28px; border-color: #d6ad60; }
 #about .about-copy .lead { font-size: 16px; line-height: 1.85; margin: 0 0 20px; font-weight: 400; }
 #about .about-copy .lead:first-of-type { font-size: 20px; line-height: 1.65; font-weight: 500; margin-bottom: 28px; }
-#about .about-copy .lead:last-of-type { border-top: 1px solid #e9e6de; padding-top: 24px; font-weight: 500; }
+#about .about-copy .lead:has(+ .about-actions) { border-top: 1px solid #e9e6de; padding-top: 24px; font-weight: 500; }
 #about .about-copy .btn { background: #000; color: #fff; border-color: #000; margin-top: 0; }
 #about .about-copy .btn:hover { background: #222; border-color: #d6ad60; }
+.about-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+#about .about-actions .btn { max-width: 100%; white-space: normal; }
+#about .about-actions .about-whatsapp { background: transparent; color: #000; }
+#about .about-actions .about-whatsapp:hover { background: #eee; }
+#about .about-booking-note { margin: 8px 0 0; font-size: 14px; }
 @media (max-width: 991px) {
   .home-hero { background-position: 65% center; }
   .home-hero .hero-title { max-width: 580px; }

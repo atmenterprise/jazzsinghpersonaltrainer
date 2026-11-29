@@ -42,9 +42,17 @@ export default function Home() {
               <hr className="light" />
               <p className="lead">{about.introduction}</p>
               {about.description.split(/\n\s*\n/).map((paragraph, index) => <p className="lead" key={index}>{paragraph}</p>)}
-              <a href="/booking#book" className="btn btn-default btn-lg page-scroll" rel="noopener noreferrer">
-                {about.cta_text}
-              </a>
+              <div className="about-actions">
+                <a href="/booking#book" className="btn btn-default btn-lg page-scroll" aria-describedby={about.cta_note ? 'about-booking-note' : undefined}>
+                  {about.cta_text}
+                </a>
+                {about.whatsapp_text && about.whatsapp_url && (
+                  <a href={about.whatsapp_url} className="btn btn-default btn-lg about-whatsapp" target="_blank" rel="noopener noreferrer">
+                    {about.whatsapp_text}
+                  </a>
+                )}
+              </div>
+              {about.cta_note && <p id="about-booking-note" className="about-booking-note">{about.cta_note}</p>}
             </div>
           </div>
         </div>

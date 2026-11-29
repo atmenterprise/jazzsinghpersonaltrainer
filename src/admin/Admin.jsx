@@ -10,7 +10,8 @@ const labels = {
   audience_title: 'Who it’s for — heading', audience_content: 'Who it’s for — content',
   included_title: 'What’s included — heading', included_content: 'What’s included — content',
   results_title: 'Results — heading', results_content: 'Results — content',
-  investment_title: 'Investment — heading', investment_content: 'Investment — content', introduction: 'Introduction', cta_text: 'Booking button text', image_url: 'Image URL', short_description: 'Short description', name: 'Name', program_id: 'Service ID', page_url: 'Page slug', image: 'Client photo URL', link: 'Original story URL', featured: 'Feature on homepage', url: 'Image URL', alt: 'Alternative text', focus: 'Story focus', headline: 'Homepage headline', summary: 'Homepage summary', excerpt: 'Story excerpt' };
+  investment_title: 'Investment — heading', investment_content: 'Investment — content', introduction: 'Introduction', cta_text: 'Booking button text',
+  cta_note: 'Booking note', whatsapp_text: 'WhatsApp button text', whatsapp_url: 'WhatsApp link (HTTPS)', image_url: 'Image URL', short_description: 'Short description', name: 'Name', program_id: 'Service ID', page_url: 'Page slug', image: 'Client photo URL', link: 'Original story URL', featured: 'Feature on homepage', url: 'Image URL', alt: 'Alternative text', focus: 'Story focus', headline: 'Homepage headline', summary: 'Homepage summary', excerpt: 'Story excerpt' };
 const blank = resource => ({
   ...Object.fromEntries(Object.entries(resources[resource]).map(([key, [type]]) => [key, type === 'boolean' ? false : ''])),
   ...(['about', 'specialistareas'].includes(resource) ? { image_url: resource === 'about' ? 'img/profile/profile.jpg' : 'img/icons/treadmill.gif' } : {}),

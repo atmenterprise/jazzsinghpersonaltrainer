@@ -15,7 +15,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test:smoke": "node scripts/smoke-next.mjs",
-    "db:migrate:access": "node --env-file-if-exists=.env scripts/migrate-access-requests.js"
+    "db:migrate:access": "node --env-file-if-exists=.env scripts/migrate-access-requests.js",
+    "db:migrate:about": "node --env-file-if-exists=.env scripts/migrate-about-actions.js"
   },
   "dependencies": {
     "@neon/auth": "^0.8.2",

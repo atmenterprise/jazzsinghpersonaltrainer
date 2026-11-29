@@ -61,8 +61,9 @@ test('database errors do not leak credentials or internals', async () => {
 });
 
 test('About Me and Specialist Areas validate required copy and safe images', () => {
-  const about = { title: 'About Me', introduction: 'Hello', description: 'My story', image_url: 'img/profile/profile.jpg', alt: 'Trainer', cta_text: 'Book now' };
+  const about = { title: 'About Me', introduction: 'Hello', description: 'My story', image_url: 'img/profile/profile.jpg', alt: 'Trainer', cta_text: 'Book now', cta_note: 'No obligation.', whatsapp_text: 'Message me', whatsapp_url: 'https://wa.me/447415547566' };
   assert.deepEqual(validate('about', about), about);
+  assert.throws(() => validate('about', { ...about, whatsapp_url: 'javascript:alert(1)' }), /HTTPS/);
   assert.throws(() => validate('about', { ...about, introduction: '' }), /introduction/);
   const area = { name: 'Strength', description: 'Training support', image_url: 'https://example.com/icon.png' };
   assert.deepEqual(validate('specialistareas', area), area);
