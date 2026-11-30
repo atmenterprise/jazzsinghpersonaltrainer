@@ -16,9 +16,8 @@ export default function Faq() {
         <div className="container faq-page-content">
           <FAQ />
           <div className="faq-page-cta">
-            <h2>Your results begin with a complimentary consultation.</h2>
-            <p>Find out more by booking your complimentary consultation today.</p>
-            <div><a href="/booking#book" className="btn btn-primary btn-lg">Book Your Complimentary Consultation</a><a href="/#contact" className="btn btn-default">Contact Jaz</a></div>
+            <h2>Book your free Health MOT</h2>
+            <div><a href="/booking#book" className="btn btn-primary btn-lg">Book your free Health MOT</a><a href="/#contact" className="btn btn-default">Contact Jaz</a></div>
           </div>
         </div>
       </main>

@@ -23,7 +23,7 @@ export default function Booking() {
             <div className="booking-section-heading"><h2 id="booking-process-title">Booking Process</h2><hr className="primary" /><p>Select a suitable date and time for you from the available slots from the calendar.</p></div>
             <div className="booking-layout">
               <aside className="booking-consultation" aria-label="About your consultation">
-                <span className="booking-label">Complimentary consultation</span>
+                <span className="booking-label">Book your free Health MOT</span>
                 <h3>Let’s talk about your goals.</h3>
                 <ul className="booking-facts"><li><i className="bi bi-clock" aria-hidden="true"></i><span>15 minutes</span></li><li><i className="bi bi-telephone" aria-hidden="true"></i><span>Phone call</span></li><li><i className="bi bi-check-circle" aria-hidden="true"></i><span>Free consultation</span></li></ul>
                 <p>During your 15 minute phone call appointment I will try to understand your goals and help you plan the next steps of your journey to reaching your goals.</p>

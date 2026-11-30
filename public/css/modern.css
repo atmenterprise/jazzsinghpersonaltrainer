@@ -184,11 +184,9 @@ header .btn-primary { margin: 14px 0 0; }
   to { opacity: 1; transform: scale(1); }
 }
 .hero-message { max-width: 660px; text-align: center; }
-.home-hero .hero-welcome { max-width: 540px; margin: 0 auto 24px; font-size: 17px; line-height: 1.8; color: #ddd; }
-.home-hero .hero-welcome .highlight { font-weight: 500; color: #fff; }
+.home-hero .hero-subtitle { max-width: 540px; margin: 18px auto 0; font-size: 17px; line-height: 1.8; color: #ddd; }
 .home-hero .hero-title { max-width: 660px; font-size: clamp(36px, 4.7vw, 66px); line-height: 1.14; font-weight: 600; text-wrap: balance; margin: 0 auto; }
 .home-hero .hero-title .highlight { color: #d6ad60; font-weight: 600; }
-.home-hero .hero-title a { text-decoration: underline; text-decoration-color: #d6ad6060; text-underline-offset: 8px; text-decoration-thickness: 1px; }
 .home-hero .hero-cta { margin-top: 32px; color: #000; font-size: 15px; padding: 17px 24px; }
 .hero-actions { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 100%; }
 .hero-socials { width: 100%; margin-top: 24px; }
@@ -228,7 +226,7 @@ header .btn-primary { margin: 14px 0 0; }
   .hero-brand { grid-column: 1; grid-row: 1; padding: 16px 0; margin-bottom: 32px; }
   .hero-logo-link { width: clamp(170px, 44vw, 230px); }
   .hero-message { grid-column: 1; grid-row: 2; }
-  .home-hero .hero-welcome { font-size: 15px; margin-bottom: 24px; }
+  .home-hero .hero-subtitle { font-size: 15px; }
   .home-hero .hero-title { font-size: clamp(34px, 8vw, 52px); }
   .home-hero .hero-cta { font-size: 14px; }
   .hero-socials { margin-top: 28px; }
@@ -494,6 +492,7 @@ header .btn-primary { margin: 14px 0 0; }
 .home-success { background: var(--section-soft); color: var(--ink); border-top: 1px solid #e9e6de; border-bottom: 1px solid #e9e6de; }
 .home-success .success-divider { width: 48px; max-width: 48px; border: 0; border-top: 3px solid var(--gold); margin: 22px auto 26px; opacity: 1; }
 .success-intro { max-width: 620px; margin: 0 auto 36px; color: #000; }
+.success-intro small { display: block; margin-top: 6px; font-size: 14px; color: #555; }
 .home-story-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
 .home-story { display: flex; flex-direction: column; grid-column: span 2; min-width: 0; padding: 28px; border: 1px solid #00000012; border-radius: 14px; background: #fff; color: #000; }
 .home-story:nth-last-child(-n + 2) { grid-column: span 3; }

@@ -13,19 +13,14 @@ export default function Header() {
             </a>
           </div>
 
-          {/* welcome message */}
           <div className="hero-message">
-            <p className="hero-welcome">
-              Welcome to <span className="highlight">{siteConfig.title}</span>.
-              The place to begin your transformation journey.
-            </p>
             <h1 id="hero-title" className="hero-title">
-              <span className="highlight">{siteConfig.title}</span>
-              {' | Personal Trainer & Nutritionist in Ilford'}
+              <span className="highlight">Prediabetic?</span> High blood pressure or cholesterol?
             </h1>
+            <p className="hero-subtitle">Lose fat, get stronger and take control of your health.</p>
             <div className="hero-actions">
               <a href="/booking#book" className="btn btn-primary btn-lg page-scroll hero-cta">
-                Book Your Complimentary Consultation
+                Book your free Health MOT
               </a>
               {/* social icons here */}
               <div className="hero-socials">

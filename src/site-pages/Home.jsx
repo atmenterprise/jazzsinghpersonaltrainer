@@ -66,7 +66,7 @@ export default function Home() {
         <div className="container">
           <div className="row">
             <div className="col-lg-12 text-center">
-              <h2 id="services-title" className="section-heading highlight">Specialist Areas</h2>
+              <h2 id="services-title" className="section-heading highlight">Support for Blood Sugar, Cholesterol &amp; Blood Pressure</h2>
               <hr className="primary" />
               <p className="specialist-intro">Personalised support for the way you train, eat and feel. Find the focus that fits your goals.</p>
             </div>
@@ -129,7 +129,10 @@ export default function Home() {
             <div className="col-lg-12 text-center">
               <h2 id="success-title" className="section-heading highlight">Client Success Stories</h2>
               <hr className="success-divider" aria-hidden="true" />
-              <p className="success-intro">Different starting points. Personal support. Progress in everyday life.</p>
+              <p className="success-intro">
+                Real clients. Real plans. Yours could be next.
+                <small>Results vary from person to person.</small>
+              </p>
             </div>
           </div>
         </div>
@@ -137,9 +140,9 @@ export default function Home() {
         <div className="container">
           <HomeSuccessStories entries={featuredTestimonials} />
           <div className="stories-cta">
-            <h3>Your results begin with a complimentary consultation.</h3>
+            <h3>Book your free Health MOT</h3>
             <div className="stories-actions">
-              <a href="/booking#book" className="btn btn-primary btn-lg">Book Your Complimentary Consultation</a>
+              <a href="/booking#book" className="btn btn-primary btn-lg">Book your free Health MOT</a>
               <a href="/testimonials" className="btn btn-default btn-md">Read more Client Success Stories &raquo;</a>
             </div>
           </div>
@@ -155,9 +158,9 @@ export default function Home() {
             <div>
               <span className="section-eyebrow">Let’s get started</span>
               <h2 id="contact-title">Contact</h2>
-              <p>Your results begin with a complimentary consultation.</p>
+              <p>Book your free Health MOT</p>
             </div>
-            <a href="/booking#book" className="btn btn-primary btn-lg">Book your consultation <span aria-hidden="true">↗</span></a>
+            <a href="/booking#book" className="btn btn-primary btn-lg">Book your free Health MOT <span aria-hidden="true">↗</span></a>
           </div>
           <div className="contact-grid">
             <div className="contact-card">

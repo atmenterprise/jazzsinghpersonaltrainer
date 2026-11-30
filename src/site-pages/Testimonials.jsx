@@ -49,7 +49,7 @@ export default function Testimonials() {
             <span className="section-eyebrow">Personal support. Everyday progress.</span>
             <h1 id="testimonials-title">Client Success Stories</h1>
             <p>Hear from my clients their own success stories over the years and how I have helped them achieve their goals.</p>
-            <a href="/booking#book" className="btn btn-primary btn-lg">Book Your Complimentary Consultation</a>
+            <a href="/booking#book" className="btn btn-primary btn-lg">Book your free Health MOT</a>
           </div>
         </header>
         <section className="stories-browser" aria-label="Browse client testimonials">
@@ -79,7 +79,7 @@ export default function Testimonials() {
               <div className="stories-grid browse-stories-grid">{result.entries.map((entry) => <TestimonialCard entry={entry} key={entry.id} onRead={(entry) => setSelectedId(entry.id)} />)}</div>
               {result.pageCount > 1 && <nav className="stories-pagination" aria-label="Story pages"><button type="button" disabled={result.page === 1} onClick={() => changePage(result.page - 1)}>← Previous</button><span>Page {result.page} of {result.pageCount}</span><button type="button" disabled={result.page === result.pageCount} onClick={() => changePage(result.page + 1)}>Next →</button></nav>}
             </> : <div className="stories-empty"><i className="bi bi-search" aria-hidden="true"></i><h2>No stories found</h2><p>Try a different name or keyword, or browse all client stories.</p><button type="button" className="btn btn-default" onClick={() => update({ q: '', view: '' })}>Clear filters</button></div>}
-            <div className="stories-cta"><h2>Your results begin with a complimentary consultation.</h2><a href="/booking#book" className="btn btn-primary btn-lg">Book Today &raquo;</a></div>
+            <div className="stories-cta"><h2>Book your free Health MOT</h2><a href="/booking#book" className="btn btn-primary btn-lg">Book your free Health MOT</a></div>
           </div>
         </section>
       </main>

@@ -27,7 +27,7 @@ export default function ProgramDetail({ title, introduction, sections }) {
               <h1 id="programme-title">{page?.title || current?.name || title}</h1>
               <div className="detail-introduction">{page ? <ProgrammeCopy text={page.introduction} introduction highlightFirst={['onlinept', 'nutritionpt'].includes(page.page_url)} /> : introduction}</div>
               <div className="detail-hero-actions">
-                <a className="btn btn-primary btn-lg" href="/booking#book">Book Your Complimentary Consultation</a>
+                <a className="btn btn-primary btn-lg" href="/booking#book">Book your free Health MOT</a>
                 <a className="btn btn-default" href="/faq">Frequently Asked Questions</a>
               </div>
             </div>

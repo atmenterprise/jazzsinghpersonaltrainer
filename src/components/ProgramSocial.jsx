@@ -10,8 +10,8 @@ export default function ProgramSocial() {
   ];
   return (
     <div className="programme-booking-card">
-      <h2>Book Your Complimentary Consultation Today.</h2>
-      <a href="/booking#book" className="btn btn-primary btn-lg">Book Now &raquo;</a>
+      <h2>Book your free Health MOT</h2>
+      <a href="/booking#book" className="btn btn-primary btn-lg">Book your free Health MOT</a>
       <div className="programme-socials">
         {links.map(([label, icon, href]) => <a key={label} href={href} aria-label={label} {...(href.startsWith('https:') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}><i className={`bi bi-${icon}`} aria-hidden="true"></i></a>)}
       </div>

@@ -41,8 +41,8 @@ export default function Footer({ hideBookingBadge = false }) {
           </nav>
           <div className="footer-booking">
             <h2>Take your next step</h2>
-            <p>Book your complimentary consultation.</p>
-            <a href="/booking#book" className="btn btn-primary">Book now <span aria-hidden="true">↗</span></a>
+            <p>Book your free Health MOT</p>
+            <a href="/booking#book" className="btn btn-primary">Book your free Health MOT <span aria-hidden="true">↗</span></a>
             <a href="/#contact" className="footer-contact-link">Contact Jaz</a>
           </div>
         </div>
@@ -55,9 +55,9 @@ export default function Footer({ hideBookingBadge = false }) {
           <p>Website designed by <a href={siteConfig.developer_webpage} target="_blank" rel="noopener noreferrer">{siteConfig.developer_name}</a></p>
         </div>
       </div>
-      {!hideBookingBadge && <Link to="/booking#book" className="floating-booking" aria-label="Schedule time with Jaz — book your complimentary consultation">
+      {!hideBookingBadge && <Link to="/booking#book" className="floating-booking" aria-label="Book your free Health MOT">
         <i className="bi bi-calendar3" aria-hidden="true"></i>
-        <span className="floating-action-label" aria-hidden="true">Schedule time with me</span>
+        <span className="floating-action-label" aria-hidden="true">Book your free Health MOT</span>
       </Link>}
       {policy && <PolicyModal policy={policy} onClose={() => setPolicy(null)} />}
     </footer>

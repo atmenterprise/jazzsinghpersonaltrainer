@@ -34,7 +34,7 @@ export default function BookingCalendar() {
     window.addEventListener('message', handleMessage);
     const observer = new MutationObserver(() => {
       const frame = host.querySelector('iframe');
-      if (frame) frame.title = 'Book your complimentary consultation with Jaz';
+      if (frame) frame.title = 'Book your free Health MOT';
     });
     observer.observe(host, { childList: true });
 

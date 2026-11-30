@@ -37,7 +37,7 @@ export default function StoryModal({ entry, onClose }) {
       </div>
       <div className="policy-modal-footer story-modal-footer">
         <button type="button" className="btn btn-default" onClick={onClose}>Back to stories</button>
-        <a className="btn btn-primary" href="/booking#book">Book Your Complimentary Consultation</a>
+        <a className="btn btn-primary" href="/booking#book">Book your free Health MOT</a>
       </div>
     </dialog>, document.body
   );
