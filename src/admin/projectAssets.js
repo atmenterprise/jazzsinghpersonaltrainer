@@ -8,7 +8,7 @@ export function projectAssetUrl(value, domain) {
 // Other projects' custom paths must never show an unrelated sample image.
 export const bundledAdminImages = [
   'img/header-jaz-training.jpg', 'img/header-jaz-coaching.jpg',
-  'img/profile/profile.jpg', 'img/logo/jazboom.png', 'img/shop/reflex.jpg',
+  'img/profile/profile.jpg', 'img/logo/jazboom.png',
   'img/testimonials/default.jpg',
   ...['treadmill', 'deadlift', 'balance', 'muscle', 'exercise-routine'].map(name => `img/icons/${name}.gif`),
   ...[1, 2, 3, 4].map(id => `img/programs/${id}.jpg`),

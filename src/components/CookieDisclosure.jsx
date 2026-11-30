@@ -38,7 +38,7 @@ export default function CookieDisclosure() {
         analytics requests. Blocking third-party services may affect appointment scheduling.
       </p>
       <p>
-        Fonts and icon styles are loaded from Google Fonts and jsDelivr. Social media and shop links lead
+        Fonts and icon styles are loaded from Google Fonts and jsDelivr. Social media links lead
         to external websites with their own privacy and cookie policies. This notice describes the services
         included in this website; it does not record consent or change your browser settings.
       </p>

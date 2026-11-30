@@ -73,5 +73,6 @@ test('every returned destination is an allowed local website route', () => {
     assert.ok(item.to.startsWith('/'));
     assert.ok(allowed.has(item.to.split('#')[0]));
     assert.ok(!item.to.includes('://'));
+    assert.notEqual(item.to, '/#shop');
   }
 });

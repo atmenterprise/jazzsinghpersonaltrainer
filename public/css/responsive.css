@@ -55,7 +55,7 @@ header:not([class]) .header-content-inner > .row > [class*="col-"] { float: none
   .footer-brand-link img { width: 60px; height: 60px; }
   .footer-legal { column-gap: 20px; row-gap: 4px; }
   .footer-legal a, .footer-legal button { font-size: 13px; }
-  .contact-intro > .btn, .shop-offer > .btn { width: 100%; }
+  .contact-intro > .btn { width: 100%; }
   .stories-pagination button { font-size: 14px; }
   .story-modal-footer .btn { width: 100%; }
   header:not([class]) .header-content-inner > .row { flex-direction: column; gap: 20px; }

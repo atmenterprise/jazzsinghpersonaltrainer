@@ -24,7 +24,6 @@ const records = [
     ['page-background', 'Inner page background', 'Programme, FAQ, booking and testimonial headers', 'img/header-jaz-training.jpg'],
     ['profile', 'Trainer profile photo', 'Home about section', 'img/profile/profile.jpg'],
     ['logo', 'Brand logo', 'Header, footer and watermarks', settings.logo],
-    ['shop', 'Shop image', 'Home shop section', 'img/shop/reflex.jpg'],
     ...['treadmill', 'deadlift', 'balance', 'muscle', 'exercise-routine'].map(name => [name, `${name} specialist icon`, 'Home specialist areas', `img/icons/${name}.gif`]),
   ].map(([key, label, location, url]) => ['images', key, { label, location, url, alt: label }]),
 ];

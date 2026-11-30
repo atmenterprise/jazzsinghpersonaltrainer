@@ -37,7 +37,6 @@ export function createWebsiteGuide({ siteConfig, programs = [], testimonials = [
     results: reply('The site includes client stories about strength, confidence, weight loss and healthier habits. These are individual experiences, not guaranteed results. Read the full stories or discuss your goals directly with Jaz.', [stories, link('Website disclaimer', '/disclaimer'), booking], 'results'),
     stories: reply('You can browse client stories, search by name or experience, and filter Featured stories on the testimonials page. “Read the full story” opens the complete feedback in a pop-up.', [stories], 'stories'),
     faq: reply('The FAQ page covers gym membership, training sessions, online coaching, nutrition and how to get started. You can open each question to read its full answer.', [faq], 'faq'),
-    shop: reply('The Shop section links to Reflex Nutrition and displays a 22% discount offer. Offers and eligibility can change, so check the retailer’s terms before buying. I can show you the website’s Shop section; I can’t recommend supplements or place an order.', [link('View the Shop section', '/#shop')], 'shop'),
     privacy: reply('The combined Privacy & GDPR policy explains website information, analytics, Calendly scheduling, cookies and privacy rights. Chat replies are prepared locally from reviewed website information; this guide does not send your messages to an AI service.', [link('Privacy & GDPR policy', '/privacy')], 'privacy'),
     changes: reply('I can’t access appointments, change a booking or see live availability. Use the booking details or confirmation sent by Calendly, or contact Jaz for help with an existing appointment.', [contact, booking], 'booking'),
     hours: reply('Jaz’s current appointment availability is shown in the Calendly calendar on the Booking page. The website does not list a separate personal-training timetable or Jaz’s working hours.', [booking, contact], 'booking'),
@@ -75,7 +74,6 @@ export function createWebsiteGuide({ siteConfig, programs = [], testimonials = [
     if (/\b(online|remote|video|virtual)\b/.test(q)) return answers.online;
     if (/\b(1:1|one to one|1 to 1|one on one|individual training)\b/.test(q)) return answers.one;
     if (/\b(health check|nutrition|nutritionist|diet|blood sugar|cholesterol|blood pressure)\b/.test(q)) return answers.nutrition;
-    if (/\b(shop|reflex|discount|supplements?|buy)\b/.test(q)) return answers.shop;
     const named = testimonials.find((entry) => {
       const name = normalise(entry.testimonial.author);
       return name && (` ${q} `).includes(` ${name} `);

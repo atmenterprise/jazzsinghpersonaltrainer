@@ -113,7 +113,6 @@ header .btn-primary { margin: 14px 0 0; }
 #programmes .thumbnail .btn { border-color: #d6ad60; }
 #programmes .thumbnail .btn:hover { border-color: var(--gold); }
 .cropped-image { width: 100%; height: 360px; object-fit: cover; }
-#shop .thumbnail { padding-top: 32px; }
 #success .thumbnail { border-top: 3px solid var(--gold); }
 #success .panel-body { padding: 10px 8px; }
 #contact h2.lead { margin-bottom: 24px; }
@@ -212,7 +211,8 @@ header .btn-primary { margin: 14px 0 0; }
 #about .about-copy .btn:hover { background: #222; border-color: #d6ad60; }
 .about-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 #about .about-actions .btn { max-width: 100%; white-space: normal; }
-#about .about-actions .about-whatsapp { background: transparent; color: #000; }
+#about .about-actions .about-whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: transparent; color: #000; }
+#about .about-whatsapp .bi { font-size: 1.15em; line-height: 1; }
 #about .about-actions .about-whatsapp:hover { background: #eee; }
 #about .about-booking-note { margin: 8px 0 0; font-size: 14px; }
 @media (max-width: 991px) {
@@ -335,8 +335,6 @@ header .btn-primary { margin: 14px 0 0; }
 }
 
 #services, .contact-section { background: var(--section-soft); }
-#shop { background: var(--gold); color: var(--ink); }
-#shop > .container > .text-center > hr { border-color: var(--ink); }
 .contact-intro { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-bottom: 40px; }
 .section-eyebrow { display: block; margin-bottom: 12px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; }
 .contact-intro h2 { margin: 0 0 16px; font-weight: 700; }
@@ -491,15 +489,6 @@ header .btn-primary { margin: 14px 0 0; }
 #mainNav.affix-top:not(:has(.navbar-collapse.in)) .programmes-toggle { color: #d6ad60; }
 #mainNav.affix-top:not(:has(.navbar-collapse.in)) .navbar-toggle .icon-bar { background: #fff; }
 
-/* Home shop: one clear offer with the original brand image. */
-.shop-feature { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); max-width: 980px; margin: 0 auto; overflow: hidden; border: 1px solid #e9e6de; border-radius: 16px; background: #fff; }
-.shop-brand-image { display: flex; align-items: center; justify-content: center; padding: 40px; background: #faf9f6; border-right: 1px solid #e9e6de; }
-.shop-brand-image img { display: block; width: min(100%, 220px); height: auto; object-fit: contain; mix-blend-mode: multiply; }
-.shop-offer { padding: 48px; align-self: center; }
-.shop-offer-badge { display: inline-block; padding: 5px 12px; border-radius: 6px; background: #d6ad6025; color: #7c5c20; font-size: 13px; font-weight: 600; }
-.shop-offer h3 { margin: 20px 0 16px; font-size: clamp(25px, 3vw, 34px); font-weight: 600; line-height: 1.3; text-wrap: balance; }
-.shop-offer p { color: #555; margin-bottom: 28px; }
-.shop-offer .btn { display: inline-flex; align-items: center; gap: 28px; color: #000; }
 
 /* Home stories: relatable starting points, support and specific progress. */
 .home-success { background: var(--section-soft); color: var(--ink); border-top: 1px solid #e9e6de; border-bottom: 1px solid #e9e6de; }
@@ -713,13 +702,8 @@ header .btn-primary { margin: 14px 0 0; }
   .home-story, .home-story:nth-last-child(-n + 2) { grid-column: auto; }
   .home-story:last-child { grid-column: 1 / -1; }
   .home-story.home-story-featured { gap: 28px; padding: 28px; }
-  .shop-offer { padding: 32px; }
 }
 @media (max-width: 767px) {
-  .shop-feature { grid-template-columns: minmax(0, 1fr); }
-  .shop-brand-image { padding: 28px; border-right: 0; border-bottom: 1px solid #e9e6de; }
-  .shop-brand-image img { width: 150px; }
-  .shop-offer { padding: 28px; }
   .home-story-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .home-story { padding: 24px; }
   .home-story.home-story-featured { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 28px; }

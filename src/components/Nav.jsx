@@ -9,7 +9,6 @@ const sections = [
   ['Specialist Areas', 'services'],
   ['Programmes', 'programmes'],
   ['Success Stories', 'success'],
-  ['Shop', 'shop'],
   ['Contact', 'contact'],
   ['Book Now', 'booking'],
 ];

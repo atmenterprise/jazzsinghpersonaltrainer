@@ -42,13 +42,10 @@ export default function DisclaimerContent() {
         consultation. Nothing in this notice excludes or limits liability that cannot lawfully be
         excluded or limits your statutory rights.
       </p>
-      <h3>External links and shop offers</h3>
+      <h3>External links</h3>
       <p>
-        Booking, social media and shopping links may take you to services operated by other organisations.
-        Their terms, privacy practices and availability are their responsibility. Product prices,
-        promotions and discount eligibility can change; confirm the current offer and terms with the
-        retailer before buying. A product link does not establish that a product is suitable for your
-        individual health needs.
+        Booking and social media links may take you to services operated by other organisations.
+        Their terms, privacy practices and availability are their responsibility.
       </p>
 
       <h2 className="highlight">Cookies and website tracking</h2>

@@ -48,7 +48,8 @@ export default function Home() {
                 </a>
                 {about.whatsapp_text && about.whatsapp_url && (
                   <a href={about.whatsapp_url} className="btn btn-default btn-lg about-whatsapp" target="_blank" rel="noopener noreferrer">
-                    {about.whatsapp_text}
+                    <i className="bi bi-whatsapp" aria-hidden="true"></i>
+                    <span>{about.whatsapp_text}</span>
                   </a>
                 )}
               </div>
@@ -145,27 +146,6 @@ export default function Home() {
         </div>
 
         <img src={`/${siteConfig.logo}`} className="logowatermark" alt="jaz boom logo" />
-      </section>
-
-      {/* Shop Section */}
-      <section id="shop" aria-labelledby="shop-title">
-        <div className="container">
-          <div className="text-center">
-            <h2 id="shop-title" className="section-heading highlight">Shop</h2>
-            <hr className="primary" />
-          </div>
-          <div className="shop-feature">
-            <div className="shop-brand-image">
-              <img src="/img/shop/reflex.jpg" loading="lazy" alt="Reflex Nutrition" />
-            </div>
-            <div className="shop-offer">
-              <span className="shop-offer-badge">22% off</span>
-              <h3>Get 22% off Reflex Nutrition</h3>
-              <p>At the forefront of Sports Nutrition for 25 years</p>
-              <a href="https://bit.ly/3Ay9c7O" className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Shop Now <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* Contact Section */}

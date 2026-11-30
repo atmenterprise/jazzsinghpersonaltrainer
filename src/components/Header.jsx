@@ -20,11 +20,8 @@ export default function Header() {
               The place to begin your transformation journey.
             </p>
             <h1 id="hero-title" className="hero-title">
-              Reach Your <span className="highlight">Health</span> &{' '}
-              <span className="highlight">Fitness</span> goals with{' '}
-              <a href="#">
-                <span className="highlight">Jaz BooM</span>
-              </a>
+              <span className="highlight">{siteConfig.title}</span>
+              {' | Personal Trainer & Nutritionist in Ilford'}
             </h1>
             <div className="hero-actions">
               <a href="/booking#book" className="btn btn-primary btn-lg page-scroll hero-cta">

@@ -44,9 +44,9 @@ export default function PrivacyContent() {
         by law. Google and Calendly have their own privacy policies, linked in the cookie section below.
       </p>
       <p>
-        Social media and shop links lead to other organisations’ websites. Information you provide
+        Social media links lead to other organisations’ websites. Information you provide
         to those organisations is covered by their own policies. Review their policies before sharing
-        personal information or making a purchase.
+        personal information.
       </p>
 
       <h2>Website guide</h2>
