@@ -14,7 +14,7 @@ for (const path of ['/', '/booking', '/onetoonept', '/couplept', '/onlinept', '/
   }
   console.log(`PASS public ${path}`);
 }
-for (const path of ['/css/main.css', '/css/modern.css', '/img/header-jaz-training.jpg', '/admin/atm-logo.svg']) {
+for (const path of ['/css/main.css', '/css/modern.css', '/img/header-jaz-training.jpg', '/img/header-jaz-training-mobile.webp', '/admin/atm-logo.svg']) {
   assert.equal((await fetch(`${base}${path}`)).status, 200, path);
   console.log(`PASS asset ${path}`);
 }

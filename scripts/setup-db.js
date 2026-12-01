@@ -44,6 +44,22 @@ await sql.transaction([
     WHERE admin_content.resource = 'testimonials'
       AND admin_content.data = ${JSON.stringify(validate(resource, data))}::jsonb
       AND admin_content.data IS DISTINCT FROM EXCLUDED.data`),
+  sql`UPDATE admin_content
+    SET data = data || CASE resource
+      WHEN 'programmes' THEN jsonb_build_object('name', 'Free Health MOT')
+      WHEN 'programme_pages' THEN jsonb_build_object(
+        'title', 'Free Health MOT',
+        'introduction', regexp_replace(data ->> 'introduction', '^Health Check ', 'Free Health MOT ')
+      )
+    END,
+    version = version + 1,
+    updated_at = now()
+    WHERE project_id = ${project.id}
+      AND data ->> 'page_url' = 'nutritionpt'
+      AND (
+        (resource = 'programmes' AND data ->> 'name' = 'Health Check')
+        OR (resource = 'programme_pages' AND data ->> 'title' = 'Health Check')
+      )`,
 ]);
-console.log(`Database ready. Imported ${records.length} initial records into ${project.id}; existing records were preserved.`);
+console.log(`Database ready for ${project.id}. Checked ${records.length} seed records and applied applicable content updates.`);
 if (!process.env.ADMIN_PROJECT_OWNER_SUB) console.log('Set ADMIN_PROJECT_OWNER_SUB to the initial owner authentication subject and rerun setup to grant access to the imported project.');

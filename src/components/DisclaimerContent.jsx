@@ -66,12 +66,6 @@ export default function DisclaimerContent() {
       </p>
       <ul className="policy-credits">
         <li>
-          Nutrition programme image credit:{' '}
-          <a href="https://unsplash.com/@fishmac" target="_blank" rel="noopener noreferrer">Vitalii Pavlyshynets</a>{' '}
-          on{' '}
-          <a href="https://unsplash.com/photos/assorted-fruits-and-vegetables-on-green-surface-kcRFW-Hje8Y" target="_blank" rel="noopener noreferrer">Unsplash</a>.
-        </li>
-        <li>
           Animated icons credited to Freepik on Flaticon:{' '}
           <a href="https://www.flaticon.com/free-animated-icons/strong" target="_blank" rel="noopener noreferrer">strong</a>,{' '}
           <a href="https://www.flaticon.com/free-animated-icons/gym" target="_blank" rel="noopener noreferrer">gym</a>{' '}

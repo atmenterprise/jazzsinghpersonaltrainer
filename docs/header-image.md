@@ -2,7 +2,7 @@
 
 Created with the built-in image generation tool, replacing the generic trainer with a likeness of Jaz based on the project's reference photographs. This is an AI-edited brand scene; the client and session are illustrative.
 
-Current web asset: `public/img/header-jaz-training.jpg` (JPEG, optimised for the header). See [the current active-training image and prompt](header-training-image.md). The previous `public/img/header-jaz-coaching.jpg` and `public/img/header-coaching.jpg` are retained. The notes below describe the earlier coaching version.
+See [the current leg-press header assets and prompt](header-training-image.md). The notes below describe the earlier coaching images, `public/img/header-jaz-coaching.jpg` and `public/img/header-coaching.jpg`.
 
 ## Identity references
 

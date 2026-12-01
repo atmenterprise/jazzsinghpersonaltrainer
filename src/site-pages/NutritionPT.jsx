@@ -48,10 +48,10 @@ export default function NutritionPT() {
   ];
 
   return <ProgramDetail
-    title='Health Check'
+    title='Free Health MOT'
     introduction={<>
 <p className="lead highlight">
-                  Health Check tailored just for you.
+                  Free Health MOT tailored just for you.
                 </p>
                 <p className="lead">
                   Health check to help to highlight what symptoms and habits are holding you back from reaching

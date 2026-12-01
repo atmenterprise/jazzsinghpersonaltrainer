@@ -1,12 +1,14 @@
 # Active training header image
 
-Current web asset: `public/img/header-jaz-training.jpg`, an optimised JPEG generated with the built-in image tool. It shows an illustrative active coaching scene based on Jaz's likeness and the gym photographs in the project. It is not a photograph of a real client appointment.
+The shared website header uses `public/img/header-jaz-training.jpg`, a widescreen edit of the supplied leg-press coaching photo created with the built-in image generation tool. The mobile homepage uses `public/img/header-jaz-training-mobile.webp`, cropped from the supplied photo.
 
-The previous `public/img/header-jaz-coaching.jpg` remains available. The website retains its existing header layout, dark overlays, typography and logo treatment.
+## Leg-press header prompt
 
-## Physique correction
+Use case identity-preserve photo editing. Edit the supplied real personal-training photo into a photorealistic wide 16:9 website header, using the attached photo as the edit target. Keep Jaz's and the client's recognizable facial features, natural proportions, hair and head covering, authentic clothes, exact focused expressions, the leg-press exercise, pose and equipment geometry. Reframe by cropping unused ceiling and lower floor and extending the existing real gym scene primarily on the left. Place Jaz and the client together between 59% and 85% from the left, with both heads and the leg press clearly inside the middle 65% of the image height. Keep the left 45% low-detail with dark, softly receding gym equipment to allow overlaid white and gold web content. Grade toward near-black and charcoal with a subtle warm neutral tone that complements muted gold #d6ad60. Soften harsh overhead glare, maintain natural skin and clear midtone detail around both faces, and let the outer edges gently fall toward black. Preserve the candid realism of the original session and anatomical accuracy. Output only the photograph, without added text or graphics.
 
-The current asset was revised with the built-in image generation tool to match Jaz's slimmer build in the real About Me and programme photographs. The gym scene, client, composition and space for header copy are preserved. This replaces the earlier stocky-build interpretation in the original generation brief below.
+## Previous squat header
+
+The previous squat scene was revised with the built-in image generation tool to match Jaz's slimmer build in the About Me and programme photographs.
 
 ### Final edit prompt
 

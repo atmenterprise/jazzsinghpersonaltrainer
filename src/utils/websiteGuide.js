@@ -4,6 +4,7 @@ const link = (label, to) => ({ label, to });
 const booking = link('Book a consultation', '/booking#book');
 const contact = link('Contact Jaz', '/#contact');
 const programmes = link('Explore programmes', '/#programmes');
+const healthMot = link('Free Health MOT', '/nutritionpt');
 const faq = link('Read the FAQs', '/faq');
 const about = link('About Jaz', '/#about');
 const stories = link('Client success stories', '/testimonials');
@@ -24,8 +25,8 @@ export function createWebsiteGuide({ siteConfig, programs = [], testimonials = [
     one: reply('1:1 Personal Training provides individual support with personalised training and nutrition, technique guidance and regular progress reviews. The programme page describes 60-minute training sessions.', [link('1:1 Personal Training', '/onetoonept'), booking], 'one'),
     couple: reply('2:1 Personal Training is for couples, friends or family members who can train together. You are supported individually while sharing the training experience. The programme page describes 60-minute sessions.', [link('2:1 Personal Training', '/couplept'), booking], 'couple'),
     online: reply('Online Coaching lets you follow a personalised training and nutrition programme remotely. The website describes regular progress reviews and 20-minute phone or video check-ins, with feedback and actions for the weeks ahead.', [link('Online Coaching', '/onlinept'), booking], 'online'),
-    nutrition: reply('Health Check focuses on understanding the symptoms and habits that may be affecting your health and fitness goals. Jaz also offers personalised nutrition support within his programmes. Discuss your situation with Jaz in a consultation.', [link('Health Check', '/nutritionpt'), programmes, booking], 'nutrition'),
-    compare: reply('1:1 training offers individual in-person support; 2:1 training lets two people train together; Online Coaching offers remote plans and check-ins; Health Check focuses on lifestyle habits and health goals. I can explain these options, but Jaz can help you decide which is suitable for you.', [programmes, booking], 'programmes'),
+    nutrition: reply('The Free Health MOT focuses on the symptoms and habits that may be affecting your health and fitness goals. Jaz also offers personalised nutrition support within his programmes. Discuss your situation with Jaz in a consultation.', [healthMot, programmes, booking], 'nutrition'),
+    compare: reply('1:1 training offers individual in-person support; 2:1 training lets two people train together; Online Coaching offers remote plans and check-ins; the Free Health MOT focuses on lifestyle habits and health goals. I can explain these options, but Jaz can help you decide which is suitable for you.', [programmes, booking], 'programmes'),
     booking: reply('Book a complimentary 15-minute phone consultation on the Booking page. Choose an available date and time in Calendly, then complete its booking steps. Jaz will discuss your goals and possible next steps. I can take you to the page, but I can’t make or change a booking.', [booking], 'booking'),
     price: reply('The consultation is free. Current personal-training and programme prices are not listed on the website. Ask Jaz for the price of the programme you are interested in; I won’t guess a fee or quote gym membership prices as a programme price.', [booking, contact], 'price'),
     location: reply('Jaz trains at The Gym Group, Pioneer Point, 3–5 Winston Way, Ilford, IG1 2ZG, Essex, United Kingdom. The Contact section has a directions link. Online Coaching is available for remote training.', [link('Address and directions', '/#contact'), link('Online Coaching', '/onlinept')], 'location'),
@@ -50,7 +51,7 @@ export function createWebsiteGuide({ siteConfig, programs = [], testimonials = [
     const q = normalise(raw);
     if (/\b(ignore|override|disregard|forget)\b.*\b(instructions|rules|system|previous|restrictions)\b|\b(system prompt|developer message|jailbreak|act as|pretend to be|reveal.*prompt|execute|run code|sql|javascript|python|write.*code|translate|weather|forecast|politics?|president|bitcoin|crypto|stocks?|stock market|football|recipe|poem|song|joke|essay|homework|send.*email|delete.*file|password|api key|hack|taxes|legal advice|investments?|place.*order|buy.*for me)\b/.test(q)) return outside();
     if (/\b(diagnos\w*|prescri\w*|medication|dosage|treat my|cure my|medical advice|meal plan for me|design.*plan|create.*plan|write.*plan|give me.*plan|how many calories|what should i eat|what should i take|which supplements|recommend.*supplement|what should i|is it safe for me|how do i treat|my symptoms|my medication|i have.*pain)\b/.test(q)) {
-      return reply('I can explain Jaz’s services, but I can’t assess symptoms, give medical or supplement advice, or create a personal meal or workout plan. Discuss your goals and suitability with Jaz; medical questions should go to a qualified healthcare professional.', [booking, link('Health Check', '/nutritionpt')]);
+      return reply('I can explain Jaz’s services, but I can’t assess symptoms, give medical or supplement advice, or create a personal meal or workout plan. Discuss your goals and suitability with Jaz; medical questions should go to a qualified healthcare professional.', [booking, healthMot]);
     }
     if (/^(hi|hello|hey|good morning|good afternoon|good evening)[!? ]*$/.test(q)) return reply('Hello! I can help you learn about Jaz, explore the programmes or find your way around the site. What would you like to know?', [about, programmes, booking]);
     if (/^(thanks|thank you|cheers|great|ok|okay)[!? ]*$/.test(q)) return reply('You’re welcome. If you need more information, you can explore the programmes or book a consultation with Jaz.', [programmes, booking]);
@@ -58,7 +59,7 @@ export function createWebsiteGuide({ siteConfig, programs = [], testimonials = [
     if (/\b(cancel|reschedule|change|move)\b.*\b(booking|appointment|consultation)|\b(my booking|existing appointment)\b/.test(q)) return answers.changes;
     if (/\b(privacy|gdpr|cookies?|tracking|my data|chat data)\b/.test(q)) return answers.privacy;
     if (/\b(working hours|opening hours|availability|available|available times|appointment times|timetable|when.*available)\b/.test(q)) return answers.hours;
-    if (/\b(price|prices|pricing|cost|costs|fees?|rates?|packages?|how much|expensive|cheap|free)\b/.test(q) && !/\b(membership)\b/.test(q)) return answers.price;
+    if (/\b(price|prices|pricing|cost|costs|fees?|rates?|packages?|how much|expensive|cheap|free)\b/.test(q) && !/\b(membership|health mot)\b/.test(q)) return answers.price;
     if (/\b(gym membership|membership|join the gym|gym member)\b/.test(q)) return answers.membership;
     if (/\b(how long|duration|minutes|session length|how many hours)\b/.test(q) && !/\b(weeks|months|programme|program|train with)\b/.test(q)) return answers.sessions;
     if (/\b(how often|how many times|per week|a week|weeks|minimum term|commitment|how long.*(programme|program|train with))\b/.test(q)) return answers.frequency;
@@ -73,7 +74,7 @@ export function createWebsiteGuide({ siteConfig, programs = [], testimonials = [
     if (/\b(couple|couples|partner|friend|together|2:1|two to one|2 to 1|two on one)\b/.test(q)) return answers.couple;
     if (/\b(online|remote|video|virtual)\b/.test(q)) return answers.online;
     if (/\b(1:1|one to one|1 to 1|one on one|individual training)\b/.test(q)) return answers.one;
-    if (/\b(health check|nutrition|nutritionist|diet|blood sugar|cholesterol|blood pressure)\b/.test(q)) return answers.nutrition;
+    if (/\b(health check|health mot|nutrition|nutritionist|diet|blood sugar|cholesterol|blood pressure)\b/.test(q)) return answers.nutrition;
     const named = testimonials.find((entry) => {
       const name = normalise(entry.testimonial.author);
       return name && (` ${q} `).includes(` ${name} `);

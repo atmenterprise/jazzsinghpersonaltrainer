@@ -16,10 +16,11 @@ test('suggestions all lead to website information with relevant links', () => {
 });
 
 test('programme queries resolve to the correct programme pages', () => {
-  for (const [question, path] of [['Tell me about 1:1 training', '/onetoonept'], ['Can I train with a friend?', '/couplept'], ['Do you offer online coaching?', '/onlinept'], ['What is the health check?', '/nutritionpt']]) {
+  for (const [question, path] of [['Tell me about 1:1 training', '/onetoonept'], ['Can I train with a friend?', '/couplept'], ['Do you offer online coaching?', '/onlinept'], ['What is the health check?', '/nutritionpt'], ['What is the Free Health MOT?', '/nutritionpt'], ['Book the Free Health MOT', '/booking#book']]) {
     assert.ok(answer(question).links.some((item) => item.to === path), question);
   }
   assert.equal(answer('Explore programmes').links.length, 4);
+  assert.equal(answer('Book the Free Health MOT').topic, 'booking');
 });
 
 test('booking help explains the process without making appointments', () => {
