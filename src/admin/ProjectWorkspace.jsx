@@ -54,7 +54,7 @@ export default function ProjectWorkspace() {
       </fieldset></form> : <><p>{error ? 'Check your connection and try again.' : 'Manage content for every website you build. Create a project to get started, or ask your team to grant access to an existing one.'}</p>{error ? <button onClick={() => setRetry(v => v + 1)}>Try again</button> : <button className="admin-primary" onClick={() => setCreating(true)}>+ Create project</button>}</>}
     {accessAdmin && <button onClick={() => setAccessOpen(true)}>Access requests</button>}
     {!saving && <button onClick={signOut}>Sign out</button>}
-    <small>Developed by ATM Enterprise · Apps That Matter</small>
+    <small>Developed by Apps That Matter</small>
   </div></main>;
   return <Admin key={project.id} project={project} projects={projects} onProjectChange={setProject} onAccessRequests={accessAdmin ? () => setAccessOpen(true) : undefined} onCreateProject={() => { setCreating(true); setError(''); }} />;
 }

@@ -159,6 +159,12 @@ header:not([class]) .header-content-inner > .row > [class*="col-"] { float: none
   .floating-booking:hover, .website-guide-launcher:hover { transform: translateY(-2px); box-shadow: 0 6px 20px #0000002b; }
 }
 @media (max-width: 767px) { :root { --floating-action-edge: 16px; } }
+@media (max-width: 420px) {
+  body:has(.home-hero) :is(.floating-booking, .website-guide-launcher) {
+    --floating-action-size: 44px;
+    --floating-action-edge: 6px;
+  }
+}
 @media (hover: none) { .floating-action-label { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   .floating-booking, .website-guide-launcher { animation: none; transition: none; }

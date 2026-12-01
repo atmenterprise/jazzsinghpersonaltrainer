@@ -75,6 +75,6 @@ export default function NeonAuthForm({ path }: { path: AuthPath }) {
       {path !== 'sign-in' && <Link href="/auth/sign-in">Sign in</Link>}
       {path === 'sign-in' && <><Link href="/auth/sign-up">Create an account</Link><Link href="/auth/forgot-password">Forgot password?</Link><Link href="/auth/verify-email">Resend verification email</Link></>}
     </nav>
-    <small>Developed by ATM Enterprise · Apps That Matter</small>
+    <small>Developed by Apps That Matter</small>
   </div></main>;
 }
